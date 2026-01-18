@@ -1,0 +1,14 @@
+/Users/a1234/RiderProjects/CarArrayTask/CarArrayTask/bin/Debug/net10.0/CarArrayTask
+/Users/a1234/RiderProjects/CarArrayTask/CarArrayTask/bin/Debug/net10.0/CarArrayTask.deps.json
+/Users/a1234/RiderProjects/CarArrayTask/CarArrayTask/bin/Debug/net10.0/CarArrayTask.runtimeconfig.json
+/Users/a1234/RiderProjects/CarArrayTask/CarArrayTask/bin/Debug/net10.0/CarArrayTask.dll
+/Users/a1234/RiderProjects/CarArrayTask/CarArrayTask/bin/Debug/net10.0/CarArrayTask.pdb
+/Users/a1234/RiderProjects/CarArrayTask/CarArrayTask/obj/Debug/net10.0/CarArrayTask.GeneratedMSBuildEditorConfig.editorconfig
+/Users/a1234/RiderProjects/CarArrayTask/CarArrayTask/obj/Debug/net10.0/CarArrayTask.AssemblyInfoInputs.cache
+/Users/a1234/RiderProjects/CarArrayTask/CarArrayTask/obj/Debug/net10.0/CarArrayTask.AssemblyInfo.cs
+/Users/a1234/RiderProjects/CarArrayTask/CarArrayTask/obj/Debug/net10.0/CarArrayTask.csproj.CoreCompileInputs.cache
+/Users/a1234/RiderProjects/CarArrayTask/CarArrayTask/obj/Debug/net10.0/CarArrayTask.dll
+/Users/a1234/RiderProjects/CarArrayTask/CarArrayTask/obj/Debug/net10.0/refint/CarArrayTask.dll
+/Users/a1234/RiderProjects/CarArrayTask/CarArrayTask/obj/Debug/net10.0/CarArrayTask.pdb
+/Users/a1234/RiderProjects/CarArrayTask/CarArrayTask/obj/Debug/net10.0/CarArrayTask.genruntimeconfig.cache
+/Users/a1234/RiderProjects/CarArrayTask/CarArrayTask/obj/Debug/net10.0/ref/CarArrayTask.dll
